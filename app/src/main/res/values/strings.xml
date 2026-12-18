@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">AutoClip Studio</string>
+    <string name="nav_dashboard">Beranda</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_process">Proses</string>
+    <string name="nav_results">Hasil</string>
+
+    <string name="hero_badge">STUDIO VIDEO OTOMATIS</string>
+    <string name="hero_title">Potong Video Panjang Jadi Klip Viral</string>
+    <string name="hero_subtitle">Tempel link YouTube, TikTok, atau Instagram — atau pilih video lokal untuk analisis, auto-caption SRT, &amp; export 9:16 / 16:9.</string>
+
+    <string name="url_hint">Tempel link YouTube, TikTok, atau Instagram...</string>
+    <string name="action_paste">Tempel</string>
+    <string name="action_analyze">Analyze Video</string>
+    <string name="action_pick_video">Pilih Video</string>
+    <string name="action_start_clipping">Start Clipping</string>
+    <string name="action_edit_again">Edit Ulang</string>
+    <string name="action_download_zip">Export ZIP Semua</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Lanjutkan</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Ulangi</string>
+
+    <string name="ai_notice_title">Mode Lokal — Sampel AI</string>
+    <string name="ai_notice_body">Fitur AI cloud (Gemini / auto-caption otomatis) memerlukan Firebase AI Logic. Saat ini analisis highlight &amp; transkrip menggunakan data sampel berlabel.</string>
+
+    <string name="history_title">Riwayat Clip</string>
+    <string name="history_empty_title">Belum ada riwayat clip</string>
+    <string name="history_empty_desc">Tempel URL atau pilih video lokal di atas, lalu jalankan Start Clipping untuk menyimpan hasil ke SQLite lokal.</string>
+
+    <string name="results_empty_title">Belum ada clip yang dihasilkan</string>
+    <string name="results_empty_desc">Analisis video di Beranda dan klik Start Clipping untuk melihat grid preview clip di sini.</string>
+
+    <string name="processing_idle_title">Antrean Kosong</string>
+    <string name="processing_idle_desc">Pilih video di Beranda lalu klik Start Clipping untuk memulai pipeline 7 tahap.</string>
+</resources>

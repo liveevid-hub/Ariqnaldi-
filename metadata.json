@@ -1,0 +1,6 @@
+{
+  "name": "AutoClip Studio",
+  "description": "Studio editing video otomatis berbasis AI untuk mendeteksi highlight, membuat auto-caption/SRT, mengatur aspect ratio 16:9 / 9:16 / 1:1, dan memotong clip pendek dari link YouTube, TikTok, dan Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
